@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 浅色主题资源定义文件 -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 基础应用主题 -->
+    <style name="Base.Theme.DeviceControlApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 在此处自定义浅色主题 -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <!-- 应用主题 -->
+    <style name="Theme.DeviceControlApp" parent="Base.Theme.DeviceControlApp" />
+</resources>
