@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 深色主题资源定义文件 -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 基础应用深色主题 -->
+    <style name="Base.Theme.DeviceControlApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 在此处自定义深色主题 -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>

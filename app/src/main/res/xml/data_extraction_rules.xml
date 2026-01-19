@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 数据提取规则配置文件 -->
+<!--
+   示例数据提取规则文件；根据需要取消注释并自定义。
+   详情请参见：https://developer.android.com/about/versions/12/backup-restore#xml-changes
+-->
+<data-extraction-rules>
+    <!-- 云备份配置 -->
+    <cloud-backup>
+        <!-- TODO: 使用 <include> 和 <exclude> 控制备份内容
+        <include .../>
+        <exclude .../>
+        -->
+    </cloud-backup>
+    <!--
+    <device-transfer>
+        <include .../>
+        <exclude .../>
+    </device-transfer>
+    -->
+</data-extraction-rules>

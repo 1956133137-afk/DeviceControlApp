@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 应用备份规则配置文件 -->
+<!--
+   示例备份规则文件；根据需要取消注释并自定义。
+   详情请参见：https://developer.android.com/guide/topics/data/autobackup
+   注意：此文件在API 31以下的设备上会被忽略
+   详情请参见：https://developer.android.com/about/versions/12/backup-restore
+-->
+<full-backup-content>
+    <!--
+   <include domain="sharedpref" path="."/>
+   <exclude domain="sharedpref" path="device.xml"/>
+-->
+</full-backup-content>

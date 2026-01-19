@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 示例USB设备过滤器，需要根据实际扫码设备的VID/PID进行修改 -->
+    <!-- 格式: vendor-id 和 product-id 需要是十六进制格式 -->
+    <usb-device vendor-id="04B8" product-id="0200"/> <!-- 示例设备 -->
+    <usb-device vendor-id="04B8" product-id="0201"/> <!-- 另一个示例设备 -->
+</resources>
