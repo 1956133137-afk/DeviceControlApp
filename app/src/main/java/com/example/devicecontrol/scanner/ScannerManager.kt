@@ -6,6 +6,7 @@ import android.hardware.usb.UsbManager
 import android.util.Log
 import com.yannuo.library.interfaces.QrCodeListener
 import com.yannuo.library.qrCodeHelper.QrCodeHelper
+import kotlin.math.log
 
 /**
  * 扫码管理器类
@@ -108,11 +109,7 @@ class ScannerManager(private val context: Context) {
      * 检查是否正在扫描
      * @return Boolean 是否正在扫描，true表示正在扫描，false表示未在扫描
      */
-    fun isScanning(): Boolean {
-        // 返回isScanning标志的值
-        return isScanning
-        // 返回是否正在扫描的状态
-    }
+
     
     /**
      * 获取系统中连接的USB设备列表
@@ -124,6 +121,7 @@ class ScannerManager(private val context: Context) {
         // 通过上下文获取USB服务并强制转换为UsbManager类型
         // 返回USB设备列表
         return manager.deviceList
+        Log.e(TAG, "关闭扫描设备时出错", )
         // 返回UsbManager中的设备列表映射
     }
 }

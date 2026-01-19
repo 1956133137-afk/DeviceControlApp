@@ -1,0 +1,52 @@
+# 版本定义
+[versions]
+# Android Gradle插件版本
+agp = "8.9.1"
+# Kotlin版本
+kotlin = "2.0.21"
+# AndroidX核心KTX库版本
+coreKtx = "1.17.0"
+# JUnit测试框架版本
+junit = "4.13.2"
+# AndroidX JUnit扩展版本
+junitVersion = "1.3.0"
+# Espresso测试框架版本
+espressoCore = "3.7.0"
+# AndroidX AppCompat库版本
+appcompat = "1.7.1"
+# Material Design库版本
+material = "1.13.0"
+# AndroidX Activity库版本
+activity = "1.11.0"
+# AndroidX ConstraintLayout库版本
+constraintlayout = "2.2.1"
+# Gson库版本
+gson = "2.10.1"
+
+# 库定义
+[libraries]
+# AndroidX核心KTX库
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+# JUnit测试框架
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+# AndroidX JUnit扩展
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+# Espresso测试框架
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+# AndroidX AppCompat库
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+# Material Design库
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+# AndroidX Activity库
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+# AndroidX ConstraintLayout库
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+# Gson库
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+
+# 插件定义
+[plugins]
+# Android应用程序插件
+android-application = { id = "com.android.application", version.ref = "agp" }
+# Kotlin Android插件
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 字符串资源定义文件 -->
+<resources>
+    <!-- 应用名称 -->
+    <string name="app_name">DeviceControlApp</string>
+</resources>
